@@ -1,6 +1,8 @@
 # SILA
 
-[Open the kiosk](https://modigmd.github.io/sila-review/) · [Open the mobile website](https://modigmd.github.io/sila-review/mobile.html)
+Share [SILA](https://modigmd.github.io/sila-review/) to open the kiosk on a laptop and mobile Home on a phone.
+
+[Open the kiosk](https://modigmd.github.io/sila-review/index.html) · [Open the mobile website](https://modigmd.github.io/sila-review/mobile.html)
 
 Try buying a visitor eSIM or diagnosing a connection with signal but no mobile data. The kiosk’s footer QR opens mobile Home. Inside a case, choose **Continue on my phone** to scan a QR that carries your selected plan, completed checks and next step.
 
